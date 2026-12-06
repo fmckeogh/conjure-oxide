@@ -28,52 +28,52 @@ ignored = ["strum"]
 debug = true
 
 [workspace.dependencies]
-anyhow = "1.0.102"
+anyhow = "1.0.105"
 bimap = { version = "0.6.3", features = ["serde"] }
 capitalize = "0.3"
-clap = { version = "4.6.1", features = ["derive"] }
-clap_complete = "4.6.5"
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
 defile = "0.2.1"
 derivative = "2.2.0"
-educe = "0.8.1"
+educe = "0.8.2"
 elsa = "1.11.2"
-funcmap = "0.1.8"
+funcmap = "0.1.9"
 git-version = "0.3.9"
-glob = "0.3.2"
-humantime = "2.3.0"
-indexmap = {version = "2.2", features = ["serde"]}
+glob = "0.3.4"
+humantime = "2.4.0"
+indexmap = {version = "2.14", features = ["serde"]}
 itertools = "0.15"
-inventory = "0.3.24"
-log = "0.4.32"
+inventory = "0.3.25"
+log = "0.4.35"
 mimalloc = "0.1.52"
 num-traits = "0.2.19"
 parking_lot = { version = "0.13.0", features = ["deadlock_detection"] }
 polyquine = "0.0.8"
 pretty_assertions = "1.4.1"
-proc-macro2 = "1.0.106"
-quote = "1.0.44"
-rangemap = "1.5.1"
-regex = "1.12.4"
+proc-macro2 = "1.0.107"
+quote = "1.0.47"
+rangemap = "1.9.0"
+regex = "1.13.2"
 pindakaas = { version = "0.6.1", default-features = false }
 rustsat = "0.7.5"
 rustsat-batsat = "0.7.5"
 rustsat-cadical = "0.7.5"
-schemars = "1.2.1"
-serde = { version = "1.0.228", features = ["derive"] }
-serde_json = "1.0.150"
-serde_with = { version = "3.21.0", features = ["indexmap_2"] }
+schemars = "1.2.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+serde_with = { version = "3.25.0", features = ["indexmap_2"] }
 static_assertions = "1.1.0"
 strum = "0.28.0"
 strum_macros = "0.28.0"
-syn = { version = "3.0.3", features = ["parsing","visit-mut","full"] }
-tempfile = "3.26.0"
-thiserror = "2.0.18"
+syn = { version = "3.0.10", features = ["parsing","visit-mut","full"] }
+tempfile = "3.27.0"
+thiserror = "2.0.21"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["ansi","env-filter","json",] }
 tree-sitter = "0.28.0"
 uniplate = { git = "https://github.com/conjure-cp/uniplate", rev = "460cf519b424b9b8874811a22e88f77f72a47d37" }
 ustr = { version = "1.1.0", features = ["serde"] }
-versions = "8.0.0"
+versions = "8.0.1"
 
 # Emscripten supplies libc; this revision excludes Tree-sitter's bare-Wasm shims.
 # Pin the language crate too: the runtime uses it through an upstream path dependency.

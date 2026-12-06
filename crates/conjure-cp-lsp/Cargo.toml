@@ -12,8 +12,8 @@ conjure-cp-core  ={ path = "../conjure-cp-core" }
 conjure-cp-essence-parser = { path = "../conjure-cp-essence-parser" }
 tree-sitter-essence = { path = "../tree-sitter-essence" }
 
-moka = { version = "0.12.13", features = ["future"] }
-tokio = { version = "1.52.3", features = ["full"] }
+moka = { version = "0.12.16", features = ["future"] }
+tokio = { version = "1.54.1", features = ["full"] }
 tower-lsp = "0.20.0"
 tree-sitter = { workspace = true }
 
